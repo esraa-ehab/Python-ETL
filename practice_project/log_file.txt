@@ -1,0 +1,22 @@
+2026-Apr-10-22:47:11,ETL process started
+2026-Apr-10-22:47:11,Starting Extract Phase
+2026-Apr-10-22:47:13,Ending Extract Phase
+2026-Apr-10-22:47:13,Starting Transform Phase
+2026-Apr-10-22:47:13,Ending Transform Phase
+2026-Apr-10-22:47:13,Starting Loading to CSV Phase
+2026-Apr-10-22:47:13,Ending Loading to CSV Phase
+2026-Apr-10-22:47:13,Starting Load to Database
+2026-Apr-10-22:47:13,Ending Load to Database
+2026-Apr-10-22:47:13,Data loaded to Database as table. Running the query
+2026-Apr-10-22:47:13,Process Complete.
+2026-Apr-10-22:48:01,ETL process started
+2026-Apr-10-22:48:01,Starting Extract Phase
+2026-Apr-10-22:48:02,Ending Extract Phase
+2026-Apr-10-22:48:02,Starting Transform Phase
+2026-Apr-10-22:48:02,Ending Transform Phase
+2026-Apr-10-22:48:02,Starting Loading to CSV Phase
+2026-Apr-10-22:48:02,Ending Loading to CSV Phase
+2026-Apr-10-22:48:02,Starting Load to Database
+2026-Apr-10-22:48:02,Ending Load to Database
+2026-Apr-10-22:48:02,Data loaded to Database as table. Running the query
+2026-Apr-10-22:48:02,Process Complete.
